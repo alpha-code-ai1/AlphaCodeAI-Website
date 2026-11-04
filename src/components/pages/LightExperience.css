@@ -74,6 +74,18 @@
   text-transform: uppercase;
 }
 
+/* Keep the studio descriptor readable without competing with the headline. */
+.light-hero__eyebrow {
+  font-size: 1.03125rem;
+  line-height: 1.5;
+  letter-spacing: 0.015em;
+  text-transform: none;
+}
+
+.light-hero__eyebrow .light-pulse {
+  flex-shrink: 0;
+}
+
 .light-pulse {
   display: inline-block;
   width: 10px;
@@ -126,6 +138,7 @@
   color: #3e485a;
   font-size: clamp(1rem, 1.35vw, 1.24rem);
   line-height: 1.65;
+  text-wrap: pretty;
 }
 
 .light-hero__actions {
@@ -233,10 +246,10 @@
   display: block;
   margin-top: 7px;
   color: var(--light-muted);
-  font-size: 11px;
+  font-size: 1.03125rem;
   font-weight: 600;
-  line-height: 1.35;
-  text-transform: uppercase;
+  line-height: 1.5;
+  text-transform: none;
 }
 
 .light-hero__visual {
@@ -2706,14 +2719,12 @@ button.light-capability-play:focus-visible {
 
   .light-hero {
     display: grid;
-    height: 100svh;
-    min-height: 0;
+    min-height: 100svh;
     padding-top: 92px;
     grid-template-rows: minmax(0, 1fr) auto;
   }
 
   .light-hero__layout {
-    height: 100%;
     min-height: 0;
     padding: 10px 0 20px;
   }
@@ -3279,7 +3290,7 @@ button.light-capability-play:focus-visible {
   }
 
   .light-hero__proof span {
-    font-size: 8px;
+    font-size: 1rem;
   }
 
   .light-hero__rail span {
@@ -3490,7 +3501,6 @@ button.light-capability-play:focus-visible {
     linear-gradient(90deg, rgba(244, 246, 255, 0.075) 1px, transparent 1px);
 }
 
-.app-dark .light-hero__lede,
 .app-dark .light-partners__heading p,
 .app-dark .light-partners__guide > span:not(.light-partners__progress),
 .app-dark .light-partner-card__body p,
@@ -3513,6 +3523,14 @@ button.light-capability-play:focus-visible {
 .app-dark .light-footer p,
 .app-dark .light-footer > .light-shell > span {
   color: var(--light-muted);
+}
+
+/* The main proposition needs more emphasis than secondary notes in dark mode. */
+.app-dark .light-hero__lede {
+  color: #d8deec;
+  font-weight: 500;
+  line-height: 1.65;
+  letter-spacing: 0.005em;
 }
 
 .app-dark .light-hero__proof div + div {
