@@ -109,6 +109,22 @@ const solutions = [
 
 const partners = [
   {
+    name: 'Walk Thru My Plan',
+    description: 'walkthrumyplan.com',
+    logo: '/partners/walk-thru-my-plan.webp',
+    link: 'https://walkthrumyplan.com/',
+    tileBg: '#1e2922',
+    color: '#304f3d'
+  },
+  {
+    name: 'NHB Ball & Roller',
+    description: 'nhbball.com',
+    logo: '/partners/nhb-ball-and-roller.webp',
+    link: 'https://nhbball.com/',
+    tileBg: '#f3f6fa',
+    color: '#142b44'
+  },
+  {
     name: 'Skillocraft',
     description: 'Where skills meet profession.',
     logo: '/partners/skillocraft.svg',
