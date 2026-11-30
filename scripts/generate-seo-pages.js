@@ -104,17 +104,17 @@ const renderStaticBody = (page) => `
 <main class="authority-page authority-page--${escapeHtml(page.kind)}">
   <header class="authority-hero">
     <div class="authority-shell authority-hero__inner">
-      <nav class="authority-breadcrumb" aria-label="Breadcrumb"><a href="/">AlphaCodeAI</a><span>/</span><span>${page.kind === 'case-study' ? 'Case study' : 'AI services'}</span></nav>
+      <nav class="authority-breadcrumb" aria-label="Breadcrumb"><a href="/">AlphaCodeAI</a><span>/</span>${page.kind === 'case-study' ? '<a href="/#case-studies">Case studies</a>' : '<span>AI services</span>'}</nav>
       <div class="authority-hero__copy">
         <p class="authority-eyebrow">${escapeHtml(page.eyebrow)}</p>
         <h1>${escapeHtml(page.title)}</h1>
         <p class="authority-hero__lede">${escapeHtml(page.lede)}</p>
-        <div class="authority-hero__actions"><a class="authority-button authority-button--primary" href="mailto:aryanchandwani@gmail.com?subject=AlphaCodeAI%20project%20enquiry">Discuss a project</a></div>
+        <div class="authority-hero__actions"><a class="authority-button authority-button--primary" href="mailto:aryanchandwani@gmail.com?subject=AlphaCodeAI%20project%20enquiry">Discuss a project</a>${page.externalUrl ? `<a class="authority-button authority-button--secondary" href="${escapeHtml(page.externalUrl)}">Visit the project</a>` : ''}</div>
       </div>
       <aside class="authority-hero__signal"><span>AlphaCodeAI / ${escapeHtml(page.kind.replace('-', ' '))}</span><strong>${escapeHtml(page.promise)}</strong><i></i><small>Production-grade systems · Mumbai / Worldwide</small></aside>
     </div>
   </header>
-  ${page.heroImage ? `<div class="authority-shell authority-project-image"><img src="${escapeHtml(page.heroImage)}" alt="${escapeHtml(page.title)} project view" width="1536" height="1024"></div>` : ''}
+  ${page.heroImage ? `<div class="authority-shell authority-project-image"><img src="${escapeHtml(page.heroImage)}" alt="${escapeHtml(page.heroImageAlt || `${page.title} project view`)}" width="1536" height="1024"></div>` : ''}
   <section class="authority-service-nav" aria-label="Related capabilities"><div class="authority-shell"><span>Explore</span><div>${relatedServices(page).map((service) => `<a href="${escapeHtml(service.href)}">${escapeHtml(service.label)}</a>`).join('')}</div></div></section>
   <div class="authority-shell authority-sections">
     ${page.sections.map((section, index) => `

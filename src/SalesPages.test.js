@@ -19,7 +19,7 @@ test("six distinct, reachable buying journeys with useful content", () => {
   expect(salesPages).toHaveLength(6);
   expect(
     new Set([...salesPages, ...authorityPages].map((page) => page.path)).size,
-  ).toBe(16);
+  ).toBe(salesPages.length + authorityPages.length);
   salesPages.forEach((page) => {
     expect(authorityPages.some((parent) => parent.path === page.parent)).toBe(
       true,

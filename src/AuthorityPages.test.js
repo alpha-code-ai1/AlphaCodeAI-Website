@@ -6,7 +6,7 @@ import authorityPages from './data/authorityPages.json';
 test('defines a unique, substantive set of authority pages', () => {
   const paths = authorityPages.map((page) => page.path);
 
-  expect(authorityPages).toHaveLength(10);
+  expect(authorityPages).toHaveLength(12);
   expect(new Set(paths).size).toBe(paths.length);
   expect(paths).toContain('/ai-development-company-mumbai/');
   expect(paths).toContain('/ai-agent-development/');

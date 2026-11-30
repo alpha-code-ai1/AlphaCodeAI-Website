@@ -35,7 +35,9 @@ const AuthorityPage = () => {
           <nav className="authority-breadcrumb" aria-label="Breadcrumb">
             <Link to="/">AlphaCodeAI</Link>
             <span>/</span>
-            <span>{page.kind === 'case-study' ? 'Case study' : 'AI services'}</span>
+            {page.kind === 'case-study'
+              ? <Link to="/#case-studies">Case studies</Link>
+              : <span>AI services</span>}
           </nav>
           <div className="authority-hero__copy">
             <p className="authority-eyebrow">{page.eyebrow}</p>
@@ -67,7 +69,7 @@ const AuthorityPage = () => {
 
       {page.heroImage && (
         <div className="authority-shell authority-project-image">
-          <img src={page.heroImage} alt={`${page.title} project view`} width="1536" height="1024" />
+          <img src={page.heroImage} alt={page.heroImageAlt || `${page.title} project view`} width="1536" height="1024" />
         </div>
       )}
 

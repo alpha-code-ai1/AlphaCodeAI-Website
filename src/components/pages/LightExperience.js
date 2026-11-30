@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowRightIcon,
@@ -177,6 +178,34 @@ const partners = [
 
 const caseStudies = [
   {
+    client: 'Walk Thru My Plan',
+    discipline: 'Product engineering · Interactive 3D',
+    title: 'From floor plan to shareable 3D walkthrough.',
+    challenge: 'A floor plan shows where rooms go, but it can be hard to picture how they connect or how it feels to move between them.',
+    result: 'We built a browser-based product that turns uploaded plans into walkthroughs, shows processing progress and lets people share the finished tour by link.',
+    image: '/visuals/case-walk-thru-my-plan.webp',
+    imageAlt: 'A view from the family room toward the kitchen in the Walk Thru My Plan sample house',
+    logo: '/partners/walk-thru-my-plan.webp',
+    logoBg: '#1e2922',
+    logoAspect: '224 / 44',
+    logoWidth: '224px',
+    path: '/case-studies/walk-thru-my-plan/'
+  },
+  {
+    client: 'NHB Ball & Roller',
+    discipline: 'Industrial website · Product storytelling',
+    title: 'A clearer product story for precision steel balls.',
+    challenge: 'Industrial buyers need to connect material, diameter and application before they can tell whether a component fits their requirements.',
+    result: 'We built a site that brings application examples, an interactive comparison of product ranges and a clear route to enquiry into one experience.',
+    image: '/visuals/case-nhb-ball-and-roller.webp',
+    imageAlt: 'A polished precision steel ball from the NHB Ball & Roller website',
+    logo: '/partners/nhb-ball-and-roller.webp',
+    logoBg: '#f3f6fa',
+    logoAspect: '72 / 62',
+    logoWidth: '72px',
+    path: '/case-studies/nhb-ball-and-roller/'
+  },
+  {
     client: 'Proofit',
     discipline: 'Digital experience · AI guidance',
     title: 'A calmer path from property doubt to booked inspection.',
@@ -191,7 +220,7 @@ const caseStudies = [
     logoBg: '#ffffff',
     logoAspect: '416 / 138',
     logoWidth: '174px',
-    link: 'https://proofitcompany.com'
+    path: '/case-studies/proofit-property-inspection/'
   },
   {
     client: 'Opro Maldives',
@@ -208,7 +237,7 @@ const caseStudies = [
     logoBg: '#ffffff',
     logoAspect: '524 / 176',
     logoWidth: '174px',
-    link: 'https://opromaldives.com'
+    path: '/case-studies/opro-project-control/'
   },
   {
     client: 'Okno Modhomes',
@@ -225,7 +254,7 @@ const caseStudies = [
     logoBg: '#111111',
     logoAspect: '800 / 226',
     logoWidth: '188px',
-    link: 'https://www.oknomodhomes.com/'
+    path: '/case-studies/okno-modhomes-experience/'
   },
   {
     client: 'Shapotools',
@@ -242,12 +271,12 @@ const caseStudies = [
     logoBg: '#333333',
     logoAspect: '1086 / 150',
     logoWidth: '232px',
-    link: 'https://shapotools.com'
+    path: '/case-studies/shapotools-offer-workflow/'
   }
 ];
 
 const capabilityChapters = [capabilities.slice(0, 2), capabilities.slice(2)];
-const caseStudyChapters = [caseStudies.slice(0, 2), caseStudies.slice(2)];
+const caseStudyChapters = [caseStudies.slice(0, 2), caseStudies.slice(2, 4), caseStudies.slice(4)];
 
 const ROBOT_WIDTH = 1342;
 const ROBOT_HEIGHT = 1172;
@@ -1220,6 +1249,15 @@ const LightExperience = () => {
   const [activeSolution, setActiveSolution] = useState(solutions[0]);
   const { isLight } = useTheme();
   const experienceRef = useRef(null);
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (hash !== '#case-studies') return undefined;
+    const frame = requestAnimationFrame(() => {
+      document.getElementById('case-studies')?.scrollIntoView();
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [hash]);
 
   useEffect(() => {
     const root = experienceRef.current;
@@ -1566,7 +1604,7 @@ const LightExperience = () => {
                         <div className="light-case-study__image">
                           <img
                             src={`${process.env.PUBLIC_URL}${
-                              isLight ? study.image : study.darkImage
+                              isLight ? study.image : study.darkImage ?? study.image
                             }`}
                             alt={study.imageAlt}
                             loading="lazy"
@@ -1604,15 +1642,14 @@ const LightExperience = () => {
                               <dd>{study.result}</dd>
                             </div>
                           </dl>
-                          <a
-                            href={study.link}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                          <Link
+                            to={study.path}
+                            aria-label={`Read case study for ${study.client}`}
                             className="light-case-study__link"
                           >
-                            Visit {study.client}
-                            <ArrowUpRightIcon aria-hidden="true" />
-                          </a>
+                            Read case study
+                            <ArrowRightIcon aria-hidden="true" />
+                          </Link>
                         </div>
                       </article>
                     </Reveal>

@@ -2383,15 +2383,15 @@ button.light-capability-play:focus-visible {
   box-shadow: 8px 8px 0 var(--light-ink);
 }
 
-.light-case-study-chapter:nth-child(1) .light-cases__grid > div:nth-child(2) .light-case-study {
+.light-case-study-chapter:nth-child(-n+2) .light-cases__grid > div:nth-child(2) .light-case-study {
   background: #dde5ff;
 }
 
-.light-case-study-chapter:nth-child(2) .light-cases__grid > div:nth-child(1) .light-case-study {
+.light-case-study-chapter:nth-child(3) .light-cases__grid > div:nth-child(1) .light-case-study {
   background: #ffefa7;
 }
 
-.light-case-study-chapter:nth-child(2) .light-cases__grid > div:nth-child(2) .light-case-study {
+.light-case-study-chapter:nth-child(3) .light-cases__grid > div:nth-child(2) .light-case-study {
   background: #ffdfd2;
 }
 
@@ -3602,21 +3602,21 @@ button.light-capability-play:focus-visible {
 }
 
 .app-dark .light-capability-chapter:nth-child(1) .light-services__grid > div:nth-child(2) .light-capability,
-.app-dark .light-case-study-chapter:nth-child(1) .light-cases__grid > div:nth-child(2) .light-case-study {
+.app-dark .light-case-study-chapter:nth-child(-n+2) .light-cases__grid > div:nth-child(2) .light-case-study {
   --dark-card-accent: #2bd9fe;
   --dark-card-surface: #081a24;
   background: var(--dark-card-surface);
 }
 
 .app-dark .light-capability-chapter:nth-child(2) .light-services__grid > div:nth-child(2) .light-capability,
-.app-dark .light-case-study-chapter:nth-child(2) .light-cases__grid > div:nth-child(1) .light-case-study {
+.app-dark .light-case-study-chapter:nth-child(3) .light-cases__grid > div:nth-child(1) .light-case-study {
   --dark-card-accent: #ffd34e;
   --dark-card-surface: #211b08;
   background: var(--dark-card-surface);
 }
 
 .app-dark .light-capability-chapter:nth-child(2) .light-services__grid > div:nth-child(1) .light-capability,
-.app-dark .light-case-study-chapter:nth-child(2) .light-cases__grid > div:nth-child(2) .light-case-study {
+.app-dark .light-case-study-chapter:nth-child(3) .light-cases__grid > div:nth-child(2) .light-case-study {
   --dark-card-accent: #ff6338;
   --dark-card-surface: #24120d;
   background: var(--dark-card-surface);

@@ -281,6 +281,125 @@
     ]
   },
   {
+    "path": "/case-studies/walk-thru-my-plan/",
+    "kind": "case-study",
+    "eyebrow": "Case study · Walk Thru My Plan",
+    "title": "Turning a floor plan into a walkthrough you can share",
+    "description": "How AlphaCodeAI built Walk Thru My Plan, a browser-based product for turning floor plans and imported models into shareable 3D walkthroughs.",
+    "lede": "Walk Thru My Plan helps homeowners and collaborators explore a layout before it is built. They can upload a floor plan or an existing 3D model, review the result and share an interactive walkthrough from their browser.",
+    "promise": "Product engineering · Interactive 3D",
+    "heroImage": "/visuals/case-walk-thru-my-plan.webp",
+    "heroImageAlt": "A view from the family room toward the kitchen in the Walk Thru My Plan sample house",
+    "externalUrl": "https://walkthrumyplan.com/",
+    "services": [
+      {
+        "label": "Custom software development",
+        "href": "/custom-ai-software-development/"
+      }
+    ],
+    "sections": [
+      {
+        "kicker": "Challenge",
+        "title": "Help people picture the space from a drawing",
+        "body": "A plan is useful for reading dimensions, but it asks people to mentally reconstruct sightlines, circulation and the relationship between rooms. A walkthrough gives everyone a shared view when discussing the layout.",
+        "items": [
+          "Room-to-room connections and circulation",
+          "A shared view for homeowners and collaborators"
+        ]
+      },
+      {
+        "kicker": "Approach",
+        "title": "Build the workflow from upload to review",
+        "body": "We built a project flow that accepts PDFs, image files and supported 3D models. Users can follow processing stages, return to saved projects and compare review notes with the source plan. Generated layouts focus on walls, openings, rooms and floor levels.",
+        "items": [
+          "Private uploads and saved projects",
+          "Visible processing stages and review notes",
+          "Editable DAE export and model re-import"
+        ]
+      },
+      {
+        "kicker": "Result",
+        "title": "Make the finished tour easy to share",
+        "body": "The finished walkthrough opens in a browser on a phone or computer. Viewers can move between marked points and look around each room. A share link opens the walkthrough without requiring an account and keeps the original upload private.",
+        "items": [
+          "Browser-based walkthrough",
+          "Share link for collaborators",
+          "Public sample house to try before uploading"
+        ]
+      }
+    ],
+    "proof": [],
+    "faqs": [
+      {
+        "question": "Can I try a walkthrough before uploading a plan?",
+        "answer": "Yes. The public sample house lets you move between viewpoints and look around without creating an account."
+      },
+      {
+        "question": "What can I review before sharing a tour?",
+        "answer": "You can explore the generated layout, compare it with the original plan and read review notes about assumptions or uncertain details. Verify dimensions before construction."
+      }
+    ]
+  },
+  {
+    "path": "/case-studies/nhb-ball-and-roller/",
+    "kind": "case-study",
+    "eyebrow": "Case study · NHB Ball & Roller",
+    "title": "Making precision steel balls easier for buyers to explore",
+    "description": "How AlphaCodeAI built the NHB Ball & Roller website around precision-ball applications, material and diameter comparisons, and buyer enquiries.",
+    "lede": "NHB Ball & Roller manufactures chrome steel and speciality balls for industrial customers. We built a website that helps buyers understand where the products are used, compare available ranges and prepare an enquiry.",
+    "promise": "Industrial website · Product storytelling",
+    "heroImage": "/visuals/case-nhb-ball-and-roller.webp",
+    "heroImageAlt": "A polished precision steel ball from the NHB Ball & Roller website",
+    "externalUrl": "https://nhbball.com/",
+    "services": [
+      {
+        "label": "Custom software development",
+        "href": "/custom-ai-software-development/"
+      }
+    ],
+    "sections": [
+      {
+        "kicker": "Challenge",
+        "title": "Give buyers a practical way into a technical range",
+        "body": "Precision balls look similar at a glance, yet material, size and intended use drive selection. The site needed to make those differences legible to visitors arriving with a specification or starting from an application.",
+        "items": [
+          "Different starting points for engineers and procurement teams",
+          "Material and diameter information that buyers can compare"
+        ]
+      },
+      {
+        "kicker": "Approach",
+        "title": "Organise the site around applications and specifications",
+        "body": "The site pairs examples such as wheel bearings, CV joints and dispensers with a comparison of chrome steel and speciality ranges. Selecting a material row updates the product visual while keeping the diameter range and manufacturing site in view.",
+        "items": [
+          "Application examples with product context",
+          "Interactive material and size comparison",
+          "Manufacturing and supply-chain information"
+        ]
+      },
+      {
+        "kicker": "Result",
+        "title": "Connect product research to an enquiry",
+        "body": "Visitors can move from an application to a relevant product range and then contact NHB with the size, grade and intended use. The site also gives buyers access to company and production information during that research.",
+        "items": [
+          "Product and application information in one place",
+          "Clear route from comparison to quote request"
+        ]
+      }
+    ],
+    "proof": [],
+    "faqs": [
+      {
+        "question": "What can buyers compare on the site?",
+        "answer": "The product section shows materials and diameter ranges for chrome steel and speciality balls alongside the manufacturing location."
+      },
+      {
+        "question": "What should a buyer include in an enquiry?",
+        "answer": "NHB asks buyers to share the size, grade and application so its team can respond with availability and timing."
+      }
+    ]
+  },
+  {
     "path": "/case-studies/proofit-property-inspection/",
     "kind": "case-study",
     "eyebrow": "Case study · Proofit",

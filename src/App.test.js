@@ -124,7 +124,7 @@ test('keeps the light experience sections and copy in the dark theme', async () 
     })
   ).toBeInTheDocument();
   expect(screen.getByRole('region', { name: /selected clients/i })).toBeInTheDocument();
-  expect(screen.getAllByRole('group', { name: /case study chapter/i })).toHaveLength(2);
+  expect(screen.getAllByRole('group', { name: /case study chapter/i })).toHaveLength(3);
   expect(
     screen.queryByRole('img', { name: /friendly alphacodeai robot/i })
   ).not.toBeInTheDocument();
@@ -246,9 +246,18 @@ test('groups desktop capability and case-study chapters into pairs', async () =>
   });
 
   const caseStudyChapters = screen.getAllByRole('group', {
-    name: /case study chapter \d of 2/i
+    name: /case study chapter \d of 3/i
   });
-  expect(caseStudyChapters).toHaveLength(2);
+  expect(caseStudyChapters).toHaveLength(3);
+  const caseLinks = screen.getAllByRole('link', { name: /read case study for/i });
+  expect(caseLinks.map((link) => link.getAttribute('href'))).toEqual([
+    '/case-studies/walk-thru-my-plan/',
+    '/case-studies/nhb-ball-and-roller/',
+    '/case-studies/proofit-property-inspection/',
+    '/case-studies/opro-project-control/',
+    '/case-studies/okno-modhomes-experience/',
+    '/case-studies/shapotools-offer-workflow/'
+  ]);
   caseStudyChapters.forEach((chapter) => {
     expect(chapter.querySelectorAll('article')).toHaveLength(2);
   });
