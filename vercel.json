@@ -11,5 +11,10 @@
       "destination": "/landing/",
       "permanent": true
     }
-  ]
+  ],
+  "framework": null,
+  "installCommand": "npm ci --prefix studio --no-audit --no-fund",
+  "buildCommand": "cd studio && node deploy.cjs",
+  "outputDirectory": "studio/site",
+  "trailingSlash": true
 }

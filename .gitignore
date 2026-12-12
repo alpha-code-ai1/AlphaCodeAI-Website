@@ -23,3 +23,9 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+/studio/node_modules/
+/studio/site/*
+!/studio/site/assets/
+/studio/site/assets/*.js
+/studio/site/assets/*.css
+/studio/site/assets/mark.svg

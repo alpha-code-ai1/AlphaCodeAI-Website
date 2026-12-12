@@ -1,0 +1,95 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:d;src:url(../site/assets/sans.woff2);font-weight:100 1000}
+@font-face{font-family:n;src:url(../site/assets/serif.woff2);font-style:italic;font-weight:200 800}
+*{box-sizing:border-box}body{margin:0;background:#10172d;color:#111831;font:550 25px d;letter-spacing:-.03em}
+main,section,.bg,.veil{position:absolute;inset:0;overflow:hidden}section{display:none;perspective:1700px}
+.bg{background-size:cover;background-position:center}
+h1,h2,p{margin:0}h1,h2{line-height:.99;letter-spacing:-.067em;font-weight:550}
+h1{font-size:96px}h2{font-size:66px}em{font:italic 420 1.1em/.88 n;letter-spacing:-.052em}
+small{font-size:19px;display:block}label{display:block;text-transform:uppercase;letter-spacing:.11em;font:600 18px d;margin-bottom:26px}
+.brand{display:flex;align-items:center;gap:10px;letter-spacing:-.055em;font-size:30px;font-weight:750}
+.brand i{width:36px;height:36px;background:url(../site/assets/alpha.png) center/205%}
+.row{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.top,.bottom{position:absolute;left:55px;right:55px;top:40px}
+.bottom{top:auto;bottom:41px}
+.badge{border:1px solid #ffffff8c;display:inline-flex;align-items:center;gap:20px;padding:14px 25px;border-radius:50px;font-size:21px}
+.float{position:absolute}
+.card{background:#ffffffed;border:1px solid #fff;border-radius:25px;padding:24px 29px;box-shadow:0 25px 70px #1a386724}
+.phone{width:318px;height:621px;border-radius:49px;border:7px solid #101123;box-shadow:0 0 0 3px #aaa7b4,12px 31px 48px #1b143741,3px 6px 0 2px #615e73;background:#fff;padding:65px 20px 20px;overflow:hidden;position:absolute;color:#13182f}
+.phone:after{content:"";position:absolute;width:92px;height:25px;top:10px;left:calc(50% - 46px);background:black;border-radius:36px}
+.phone h2{font-size:37px}
+.phone .photo{height:246px;background:url(pool.webp) center/cover;margin:19px 0;border-radius:26px}
+.phone .badge{background:#27204f;color:#fff;display:flex;justify-content:space-between;position:absolute;bottom:16px;left:15px;right:15px;font-size:18px}
+.phone small{font-size:17px}
+.tile{padding:19px 0;border-top:1px solid #1a26511d}
+.icon{display:grid;place-items:center;background:#215af9;font-size:32px;color:white;width:58px;height:58px;border-radius:20px}
+.bar{background:#e6eafd;height:13px;border-radius:23px;overflow:hidden;margin-top:12px}
+.bar i{background:#624aff;display:block;height:100%;transform-origin:left;border-radius:20px}
+figure{margin:0;width:590px;position:absolute;right:68px;top:132px}
+figure h2{font-size:41px;margin-bottom:25px}
+.tour{position:absolute;top:211px;left:70px;width:540px}
+.tour p,.summary p{line-height:1.38;max-width:480px;margin-top:28px;font-size:29px;font-weight:480}
+.summary{position:absolute;left:65px;bottom:73px;width:640px}
+.summary h2{font-size:82px}
+.stamp{font-size:19px;padding:9px 17px;border-radius:40px;letter-spacing:0;background:#121b2a9c;color:white}
+.light{color:white}
+.line{height:3px;background:#0d41bb35;position:absolute;transform-origin:left}
+.line b{position:absolute;top:-8px;background:#2469fa;box-shadow:0 0 16px #4b74ff;width:18px;height:18px;border-radius:50%}
+</style>
+<main></main>
+<script>
+const brand='<div class="brand"><i></i>AlphaCodeAI</div>'
+const topbar=tag=>'<div class="top row">'+brand+'<span class="stamp">'+tag+'</span></div>'
+const caption=(tag,title,copy)=>'<div class="tour"><label>'+tag+'</label><h2>'+title+'</h2><p>'+copy+'</p></div>'
+const tile=(key,val)=>'<div class="row tile"><span>'+key+'</span><b>'+val+'</b></div>'
+const bar=(key,n)=>'<div style="padding:15px 0"><div class="row">'+key+'<span>'+n+'%</span></div><div class="bar"><i style="width:'+n+'%"></i></div></div>'
+const panel=(title,body)=>'<figure class="card"><label style="color:#5262a3">Interface concept</label><h2>'+title+'</h2>'+body+'</figure>'
+const solid=(color,tag,t,sub,copy,body)=>'<section style="background:'+color+'">'+topbar(tag)+caption(t,sub,copy)+body+'</section>'
+const blue='linear-gradient(115deg,#ecfbff,#adc3ff)'
+const violet='linear-gradient(120deg,#f5efff,#c2b4ff)'
+const mint='linear-gradient(125deg,#eafffa,#94e7d8)'
+const button=val=>'<div class="row" style="background:#22366a;color:white;border-radius:15px;padding:16px 23px;margin-top:15px">'+val+'<span>↗</span></div>'
+const callout=(x,y,w,icon,name,desc,delay)=>'<div class="card float pop" data-d="'+delay+'" style="top:'+y+'px;left:'+x+'px;width:'+w+'px"><div class="row" style="justify-content:start"><span class="icon">'+icon+'</span><div><small>'+name+'</small><b>'+desc+'</b></div></div></div>'
+const web=[
+'<section class="light"><div class="bg" style="background-image:url(vale.webp)"></div><div class="veil" style="background:linear-gradient(90deg,#16232c89,transparent 85%),linear-gradient(0deg,#102520b0,transparent 50%)"></div><div class="top row"><b style="font-size:38px;letter-spacing:-.06em">△ &nbsp;Vale</b><small style="margin-left:auto;margin-right:45px">The cabins &emsp; Experiences &emsp; Our story</small><span class="badge">Book a stay ↗</span></div><div class="summary" style="bottom:193px"><label>Private mountain retreats</label><h1>Find your<br><em>quiet.</em></h1><div class="badge" style="margin-top:33px;background:#fff;color:#17251e">Explore the cabins &emsp; →</div></div><div class="bottom row"><span class="stamp">Website concept</span><small>Scroll to explore ↓</small></div></section>',
+'<section style="background:#f6f4ee"><div class="bg" style="left:53%;background-position:90% center;background-image:url(vale.webp)"></div><div class="tour" style="top:105px"><label>Vale &nbsp; / &nbsp; Booking concept</label><h2>Choose your <em>stay.</em></h2><div style="margin-top:52px">'+tile('Cabin','Two bedrooms')+tile('Dates','14 – 17 June')+tile('Guests','Two adults')+button('Check availability')+'</div></div></section>',
+'<section class="light"><div class="bg" style="background-image:url(audio.webp)"></div><div class="top row"><b style="font-size:38px">◉ &nbsp;arc.</b><small style="margin-left:45px">Design &emsp; Sound &emsp; Shop</small><span class="badge">Bag (0)</span></div><div class="summary" style="bottom:175px"><label>Edition &nbsp; / &nbsp; 01</label><h1 style="font-size:112px">Pure<br>signal.</h1><span class="badge" style="margin-top:44px;background:#4062ff;border:none">Shop Arc One &emsp; ↗</span></div></section>',
+'<section style="background:#f6f1df;color:#005c56"><div class="bg" style="left:49%;background-image:url(pool.webp)"></div><div class="top row"><b style="font-size:43px;letter-spacing:-.08em">sola°</b><small style="color:#fff">STAYS &emsp; JOURNAL &emsp; CONTACT</small></div><div class="summary" style="bottom:105px"><label>Island escapes &nbsp; / &nbsp; Travel journal</label><h1 style="font-size:112px"><em>Meet me</em><br>by the sea.</h1><div class="badge" style="margin-top:55px;border-color:#005c56">Read the issue &emsp; →</div></div></section>',
+'<section style="background:#c5ff51;color:#161a13"><div class="top row"><b>Offset®</b><small>WORK &emsp; STUDIO &emsp; CONTACT ↗</small></div><div class="summary" style="bottom:134px"><h1 style="font-weight:820;letter-spacing:-.11em;font-size:183px;line-height:.85">Shape<br>culture.</h1></div><div class="kinetic float" style="left:950px;top:363px">'+Array.from({length:19},(_,i)=>'<i style="position:absolute;transform:rotate('+(i*10)+'deg);top:-209px;left:-55px;width:110px;height:418px;border:6px solid #161a13;border-radius:50%"></i>').join('')+'</div><div class="bottom row"><small>Independent design studio</small><small>Selected work ↓</small></div></section>' ]
+const apps=[
+'<section style="background:radial-gradient(at 75% 30%,white,#d7c8ff 56%,#c6bbff)">'+topbar('App concept')+'<div class="tour" style="width:410px;top:230px"><label>Roam &nbsp; / &nbsp; Travel</label><h1>Your next<br><em>escape.</em></h1></div><div class="phone" style="left:502px;top:57px"><small>roam. &emsp; &emsp; &emsp;</small><h2 style="margin-top:21px">Where to?</h2><div class="photo"></div><b>Island retreat</b><small>Maldives &nbsp; · &nbsp; 4 nights</small><div class="badge">View stay <span>→</span></div></div><div class="phone" style="left:847px;top:57px"><div class="photo" style="margin:-65px -21px 19px;background-image:url(vale.webp);background-position:87% center;height:285px"></div><h2>Alpine lodge</h2><small style="margin:10px 0 24px">A private cabin for two</small><small>'+tile('Check in','14 June')+tile('Guests','2 adults')+'</small><div class="badge">Reserve <span>→</span></div></div></section>',
+solid(violet,'Travel app concept','Booking flow','One step to <em>confirm.</em>','',panel('Your stay',tile('Alpine lodge','3 nights')+tile('Travellers','2 adults')+tile('Total','€ 780')+button('Confirm booking'))),
+'<section class="light" style="background:#071028">'+topbar('Audio app concept')+'<div class="tour" style="top:242px"><label>Arc &nbsp; / &nbsp; Audio</label><h1>In your <br><em>element.</em></h1></div><div class="phone" style="background:#191f33;color:white;left:694px;top:55px"><small>Now playing</small><div class="photo" style="background-image:url(audio.webp);background-position:right"></div><b>Midnight blue</b><div class="bar"><i style="width:66%;background:#70def2"></i></div><div class="row" style="margin:30px 28px;font-size:31px">◀ &emsp; Ⅱ &emsp; ▶</div></div></section>',
+solid(blue,'Operations app concept','Supply chain','Compare <em>suppliers.</em>','',panel('Delivery estimates',tile('Supplier A','18 days')+tile('Supplier B','12 days')+tile('Supplier C','21 days')+button('Review quotes')))]
+const ai=[
+'<section style="background:radial-gradient(at 44% 47%,white,#bcf6e9 62%,#96d4ff)">'+topbar('Automation demo')+'<div class="line" style="width:356px;left:211px;top:284px;transform:rotate(17deg)"><b></b></div><div class="line" style="width:477px;left:609px;top:394px;transform:rotate(11deg)"><b></b></div><img class="float bot" style="left:294px;top:50px;width:666px" src="../site/assets/wave-light.webp">'+callout(55,165,385,'✉','New enquiry','“Can I book a tour?”',0)+callout(808,451,410,'✓','Sales inbox','Follow-up assigned',.23)+'<div class="bottom row"><b>Enquiry &nbsp; → &nbsp; Qualification &nbsp; → &nbsp; Follow-up</b></div></section>',
+solid(mint,'Automation demo','Lead qualification','Route the <em>enquiry.</em>','',panel('New viewing request',tile('Location','Andheri')+tile('Assigned to','Sales team')+button('Confirm time'))),
+solid(blue,'Document AI demo','Pump RFQ','Read the <em>tender.</em>','',panel('Requirements',tile('Equipment','Water pump')+tile('Accessory','Motor')+tile('Reference','Page 18')+button('View source'))),
+solid(violet,'Procurement demo','Supplier search','Compare <em>offers.</em>','',panel('Motor suppliers',tile('Quote A','4 weeks')+tile('Quote B','2 weeks')+button('Review shortlist'))),
+solid(mint,'Response demo','Human review','Draft the <em>reply.</em>','',panel('Reply to buyer',tile('Requirements','Matched')+tile('References','Attached')+tile('Drawings','Review needed')+button('Open draft')))]
+const shots={'web-design':web,applications:apps,'ai-automations':ai}
+const clamp=x=>Math.max(0,Math.min(x,1)),ease=x=>1-(1-clamp(x))**3
+window.loadFilm=async id=>{
+document.querySelector('main').innerHTML=shots[id].join('')
+await Promise.all([...['vale.webp','pool.webp','audio.webp'].map(src=>{let p=new Image;p.src=src;return p.decode()}),...Array.from(document.images,x=>x.decode())])
+await Promise.all([document.fonts.load('550 30px d'),document.fonts.load('italic 420 62px n')])
+}
+window.paint=t=>{
+let k=Math.floor(t),p=t-k,enter=ease(p*6.4),exit=1-ease((1-p)*7)
+let slide=document.querySelectorAll('section')[k]
+document.querySelectorAll('section').forEach(s=>s.style.display=s===slide?'block':'none')
+const each=(q,fn)=>slide.querySelectorAll(q).forEach(fn)
+slide.style.transform='translateX('+(-exit*50)+'px) scale('+(1+exit*.045)+')'
+slide.style.opacity=1-exit*.14
+each('.bg',e=>e.style.transform='scale('+(1+p*.078)+')')
+each('.summary,.tour',e=>e.style.transform='translateY('+((1-enter)*55-p*10)+'px)')
+each('.summary,.tour',e=>e.style.opacity=.75+.25*enter)
+each('.phone',(e,i)=>e.style.transform='translateY('+((i?1:-1)*Math.sin(5*p)*17+(1-enter)*30)+'px) rotateY('+((i?-1:1)*(20-p*24))+'deg) rotateZ('+((i?1:-1)*(9-p*6))+'deg)')
+each('figure',e=>e.style.transform='translateY('+((1-enter)*120+p*16)+'px) rotateY('+(-17+14*p)+'deg) rotateX(5deg)')
+each('.tile,.bar i,.pop',(e,i)=>{let v=ease((p-(+e.dataset.d||i*.055))*6);e.style.opacity=v;e.style.transform=e.matches('i')?'scaleX('+v+')':'translateY('+(1-v)*38+'px)'})
+each('.kinetic',e=>e.style.transform='rotate('+p*90+'deg) scale('+(1.12+.14*Math.sin(p*5))+') rotateY('+(30*p)+'deg)')
+each('.bot',e=>e.style.transform='translateY('+Math.sin(p*6)*28+'px) rotate('+(-8+p*14)+'deg)')
+each('.line b',(e,i)=>e.style.left=(p*290+i*35)%100+'%')
+}
+</script>

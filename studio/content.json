@@ -1,0 +1,454 @@
+{
+  "services": [
+    {
+      "slug": "ai-development-company-mumbai",
+      "name": "AI Development Company in Mumbai",
+      "faq": [
+        [
+          "What kinds of AI projects does AlphaCodeAI take on?",
+          "We focus on production software where AI improves a real workflow: agents, chatbots, knowledge systems, document-heavy operations, decision support and custom web products."
+        ],
+        [
+          "Can you work with a company outside Mumbai?",
+          "Yes. AlphaCodeAI is based in Mumbai and works with teams in India and internationally through a remote-first delivery process."
+        ],
+        [
+          "Can you begin with a prototype?",
+          "Yes. A focused prototype is often the best way to test data quality, model behaviour, user value and integration risk before committing to a complete build."
+        ]
+      ],
+      "asset": "case-proofit.webp",
+      "alt": ""
+    },
+    {
+      "slug": "ai-agent-development",
+      "name": "AI Agent Development",
+      "faq": [
+        [
+          "What is an AI agent?",
+          "An AI agent is software that uses a model, context and approved tools to work toward a defined goal. A production agent also needs permissions, evaluation, logging and escalation paths."
+        ],
+        [
+          "Will an agent act without human approval?",
+          "Only where that is appropriate. We define explicit autonomy levels and place human approval before sensitive, expensive or irreversible actions."
+        ],
+        [
+          "Can an agent use our existing software?",
+          "Usually, yes. We connect agents to existing systems through supported APIs, databases or controlled automation after reviewing access and reliability constraints."
+        ]
+      ],
+      "asset": "case-proofit.webp",
+      "alt": ""
+    },
+    {
+      "slug": "ai-chatbot-development",
+      "name": "AI Chatbot Development",
+      "faq": [
+        [
+          "Can the chatbot answer from our documents?",
+          "Yes. We can build a retrieval layer over approved documents and systems so answers are grounded in your current business information."
+        ],
+        [
+          "What happens when the chatbot does not know?",
+          "We design explicit low-confidence and no-answer behaviour, including source clarification, information collection and handoff to the appropriate person."
+        ],
+        [
+          "Can it collect leads or create support tickets?",
+          "Yes. The assistant can collect structured information and call approved integrations to create records, tickets or follow-up tasks."
+        ]
+      ],
+      "asset": "case-proofit.webp",
+      "alt": ""
+    },
+    {
+      "slug": "generative-ai-development",
+      "name": "Generative AI Development",
+      "faq": [
+        [
+          "Which AI model will you use?",
+          "We choose models after defining the task, quality bar, latency, privacy and cost constraints. The product architecture can support more than one provider where resilience or routing is useful."
+        ],
+        [
+          "Can generative AI produce structured data?",
+          "Yes. We use constrained schemas, validation and retries when the output must be consumed by software rather than only read by a person."
+        ],
+        [
+          "How do you reduce hallucinations?",
+          "The approach depends on the task and can include retrieval from approved sources, constrained output, verification steps, clear uncertainty behaviour and human review."
+        ]
+      ],
+      "asset": "case-shapotools.webp",
+      "alt": ""
+    },
+    {
+      "slug": "rag-knowledge-systems",
+      "name": "RAG & Knowledge Systems",
+      "faq": [
+        [
+          "What data can a RAG system use?",
+          "Depending on access and format, it can use policies, product documentation, support material, project files, databases and other approved business sources."
+        ],
+        [
+          "How are document permissions respected?",
+          "We map source permissions into ingestion and retrieval so the application only returns information the current user is allowed to access."
+        ],
+        [
+          "How do you measure retrieval quality?",
+          "We build representative questions with expected evidence, then measure whether the right material is retrieved before evaluating the generated answer."
+        ]
+      ],
+      "asset": "case-proofit.webp",
+      "alt": ""
+    },
+    {
+      "slug": "custom-ai-software-development",
+      "name": "Custom AI Software Development",
+      "faq": [
+        [
+          "Can AlphaCodeAI take over an existing product?",
+          "Yes. We begin with a technical and product assessment to understand the current architecture, risks, data and priorities before proposing a transition plan."
+        ],
+        [
+          "Do you build only the AI component?",
+          "We can build an AI component, but our main strength is delivering the complete product around it: experience, application, data, integrations and deployment."
+        ],
+        [
+          "Who owns the finished software?",
+          "Ownership and licensing are agreed clearly in the project contract. Custom project deliverables are structured so clients can operate and extend what is built for them."
+        ]
+      ],
+      "asset": "case-opro.webp",
+      "alt": ""
+    },
+    {
+      "slug": "ai-workflow-automation-mumbai",
+      "name": "AI Workflow Automation in Mumbai",
+      "faq": [
+        [
+          "Can you work with our current CRM, spreadsheets and email?",
+          "Often, yes. We first check the tools, available APIs, permissions and export options. If a system cannot be integrated reliably, we explain the limitation and agree a safer handoff rather than promising an invisible workaround."
+        ],
+        [
+          "Do we need AI for every step?",
+          "No. Rules are usually better for predictable decisions. We use AI where inputs are unstructured, such as messages or documents, and combine it with validation and human review."
+        ],
+        [
+          "How much does workflow automation cost?",
+          "There is no useful flat quote without knowing the workflow. Integration count, permissions, exceptions, volume and monitoring drive cost. Tell us one process and the tools involved so we can discuss a scoped estimate, including recurring platform costs."
+        ],
+        [
+          "Can we start with a Mumbai-based team and work remotely?",
+          "Yes. AlphaCodeAI is based in Mumbai and works with teams remotely. We agree communication, access and review checkpoints around your operating needs."
+        ]
+      ],
+      "asset": "campaign-automation-v2.webp",
+      "alt": "AI processor connecting incoming messages to organised data and completed tasks"
+    },
+    {
+      "slug": "whatsapp-chatbot-development-india",
+      "name": "WhatsApp Chatbot Development in India",
+      "faq": [
+        [
+          "Is this built on the official WhatsApp Business Platform?",
+          "That is the intended integration route. We review your account, provider options and business eligibility before committing to implementation. We do not use unofficial personal-account automation."
+        ],
+        [
+          "Can the chatbot send follow-ups?",
+          "Only within the applicable WhatsApp rules, consent requirements and messaging permissions. Approved templates may be required. We scope opt-out handling and avoid unsolicited bulk outreach; platform policies and charges are checked during setup."
+        ],
+        [
+          "Will customers still be able to talk to a person?",
+          "Yes. Human handoff is a core part of the proposed workflow. The exact routing and inbox depend on your team’s tools, working hours and support process."
+        ],
+        [
+          "Can it support Hindi or other languages?",
+          "We can scope multilingual conversations around the languages your customers use. Each supported language needs approved content and representative testing; we do not assume translation quality without checking it."
+        ],
+        [
+          "What do you need to estimate the project?",
+          "Your business use case, common questions, current WhatsApp setup, expected conversation volume and the systems you want to connect. Share a short summary, without customer data, to begin."
+        ]
+      ],
+      "asset": "campaign-whatsapp-v2.webp",
+      "alt": "Graphite smartphone connected to conversation panels and a human handoff"
+    },
+    {
+      "slug": "ai-mvp-development",
+      "name": "AI MVP Development for Startups",
+      "faq": [
+        [
+          "Can you help if I only have an idea?",
+          "Yes, but an idea alone is not a development specification. Start by telling us the user, their current workaround and the result you want to improve. We can then discuss discovery and a realistic first-build scope."
+        ],
+        [
+          "How long does an AI MVP take?",
+          "It depends on the user journey, data, integrations and required quality. We estimate after defining the core scope and dependencies. We do not promise an arbitrary launch date before understanding those constraints."
+        ],
+        [
+          "Will I own the code?",
+          "Ownership, repository access, third-party licences and handover are agreed in the project contract. Bring any requirements you have before we scope the build so there are no surprises."
+        ],
+        [
+          "What happens if AI is not reliable enough for the task?",
+          "We test the riskiest behaviour early. Depending on the results, we can narrow the task, use rules, add human review or recommend not taking that approach further. A useful pilot should expose limitations, not hide them."
+        ],
+        [
+          "Can you improve an existing prototype?",
+          "Yes. Share a non-sensitive description of the current product, what works and where it breaks. We can discuss a technical review and whether to improve the existing foundation or replace specific parts."
+        ]
+      ],
+      "asset": "campaign-mvp-v2.webp",
+      "alt": "Layered product interface assembled around a golden core"
+    },
+    {
+      "slug": "ai-document-processing",
+      "name": "AI Document Processing Services",
+      "faq": [
+        [
+          "What accuracy can you guarantee?",
+          "No single accuracy figure is meaningful before testing your documents. We agree field-level acceptance criteria on a representative sample, report exceptions and keep human review where the consequences of an error matter."
+        ],
+        [
+          "Can this process scanned PDFs and images?",
+          "We can evaluate them. OCR quality depends on resolution, layout, language and legibility. Handwritten fields or damaged scans may require a different approach or manual review."
+        ],
+        [
+          "Do I need to upload confidential documents to enquire?",
+          "No. Describe the document type, volume and required fields. Do not send confidential records through this enquiry form. Sample exchange, access controls and data-processing arrangements are agreed separately."
+        ],
+        [
+          "Can extracted data go into our ERP or CRM?",
+          "Subject to available APIs and permissions, that can be part of the scope. A controlled export may be a better first step if the destination system has limited integration support."
+        ],
+        [
+          "How do we know whether automation is worthwhile?",
+          "Compare the existing handling time and error correction effort with pilot results, including review time and recurring costs. We recommend starting with a repeated document type that has enough volume to make the comparison useful."
+        ]
+      ],
+      "asset": "campaign-documents-v2.webp",
+      "alt": "Document fields flowing into a structured data table"
+    },
+    {
+      "slug": "real-estate-ai-chatbot",
+      "name": "AI Chatbot for Real Estate Lead Qualification",
+      "faq": [
+        [
+          "Will this generate new real estate leads?",
+          "It is designed to help handle and qualify enquiries from traffic you already attract. Search, campaigns and referrals bring visitors; the assistant improves the path to a useful conversation. Lead volume and sales are not guaranteed."
+        ],
+        [
+          "Can it show current pricing and availability?",
+          "Only from an approved, maintained source with clear update rules. If live information is unavailable or uncertain, the assistant should direct the buyer to your team rather than invent an answer."
+        ],
+        [
+          "Can it connect to our real estate CRM?",
+          "We assess your CRM’s API, permissions and required fields. Lead creation, assignment and duplicate handling can be included when the integration supports them."
+        ],
+        [
+          "Does it work on WhatsApp as well as the website?",
+          "Both can be scoped. A website assistant and a WhatsApp Business Platform integration have different setup, policy and operating requirements, which we review before estimating."
+        ],
+        [
+          "Can it book site visits automatically?",
+          "It can collect visit requests. Confirmed booking requires a reliable scheduling source and agreed business rules. Without those, the flow clearly tells the buyer that the team will confirm the request."
+        ]
+      ],
+      "asset": "campaign-property-v2.webp",
+      "alt": "Residential architectural model connected to enquiry and qualification panels"
+    },
+    {
+      "slug": "landing",
+      "name": "AI Automation Services",
+      "faq": [
+        [
+          "What can AI automation do for my business?",
+          "It can help interpret messages and documents, prepare responses, structure information and coordinate work between tools. We start with your actual process and decide where AI, rules or a simpler handoff is the best approach."
+        ],
+        [
+          "Do I need to replace my existing tools?",
+          "Usually not. We assess APIs, permissions and data access for the systems you already use. Where a reliable connection is not available, we agree a practical alternative before committing to a build."
+        ],
+        [
+          "Can we start with one workflow?",
+          "Yes. A bounded first pilot lets you test usefulness, quality and operating costs before expanding. We agree the input, outcome, owner and approval checkpoints first."
+        ],
+        [
+          "Will an AI agent act without our approval?",
+          "Only within the permissions and boundaries you explicitly approve. Important actions can require human review, with activity logs, exception handling and a manual fallback."
+        ],
+        [
+          "How do we get started?",
+          "Send a short description of one task, the tools involved and what a better outcome would look like. We can discuss fit without confidential files or a detailed specification."
+        ]
+      ],
+      "asset": "campaign-automation-v2.webp",
+      "alt": "AI processor connecting incoming messages to organised data and completed tasks"
+    }
+  ],
+  "cases": [
+    {
+      "slug": "case-studies/walk-thru-my-plan",
+      "name": "Walk Thru My Plan",
+      "faq": [
+        [
+          "How much of the product did AlphaCodeAI build?",
+          "We designed the end-to-end architecture and connected the upload, processing, 3D walkthrough, review and sharing features."
+        ],
+        [
+          "Can I explore a house without uploading a plan?",
+          "Yes. Open the sample house on Walk Thru My Plan to try the viewer."
+        ]
+      ],
+      "asset": "case-walk-thru-my-plan.webp",
+      "alt": "Walk Thru My Plan’s 3D house preview",
+      "website": "https://walkthrumyplan.com/",
+      "capture": "studio-0",
+      "summary": "We designed and built the platform that turns an uploaded floor plan into a 3D home you can walk through and share."
+    },
+    {
+      "slug": "case-studies/nhb-ball-and-roller",
+      "name": "NHB Ball & Roller",
+      "faq": [
+        [
+          "What did GEO mean for NHB?",
+          "We made the company, its products and their applications easier for AI systems to understand. For example, a buyer asking about wheel bearings can find an explanation alongside NHB’s product information."
+        ],
+        [
+          "Where did SSL fit in?",
+          "We addressed certificate issues on NHB’s website alongside the work on product visibility in search and AI answers."
+        ]
+      ],
+      "asset": "case-nhb-ball-and-roller.webp",
+      "alt": "NHB’s interactive wheel bearing guide",
+      "website": "https://nhbball.com/",
+      "capture": "studio-1",
+      "summary": "We fixed SSL certificate issues and improved NHB’s visibility in search engines and AI answers through SEO and GEO."
+    },
+    {
+      "slug": "case-studies/proofit-property-inspection",
+      "name": "Proofit",
+      "faq": [
+        [
+          "What does the AI produce?",
+          "It prepares a first draft from the inspection findings. The inspector reviews the content before sharing a report."
+        ],
+        [
+          "Can I see the report generator on the public site?",
+          "The website shown here is Proofit’s public site. The report workflow supports the inspection team behind the scenes."
+        ]
+      ],
+      "asset": "case-proofit.webp",
+      "alt": "Proofit’s inspection services",
+      "website": "https://proofitcompany.com/",
+      "capture": "studio-2",
+      "summary": "We built the AI pipeline that turns inspection findings into a draft report for Proofit’s team to review."
+    },
+    {
+      "slug": "case-studies/opro-project-control",
+      "name": "Opro Maldives",
+      "faq": [
+        [
+          "How does the team use the shortlist?",
+          "The team reviews suppliers against the needs of the resort project and checks the reasons for each recommendation."
+        ],
+        [
+          "Who makes the purchasing decision?",
+          "Opro’s team chooses the supplier. The AI helps compare the options before that decision."
+        ]
+      ],
+      "asset": "opro-sourcing.webp",
+      "alt": "Illustration of a supplier comparison for a resort under construction in the Maldives",
+      "website": "https://opromaldives.com/",
+      "summary": "We helped a Maldives resort builder compare supplier offers and shortlist the best fit for each project using AI."
+    },
+    {
+      "slug": "case-studies/shapotools-offer-workflow",
+      "name": "Shapotools",
+      "faq": [
+        [
+          "Why did an RFQ take about a week?",
+          "Reading the tender was only the first step. The team also had to trace references, fill out forms, prepare drawings and source the accessories needed for the pump."
+        ],
+        [
+          "What still needs an engineer’s review?",
+          "Engineers check the specification and drawings against the original RFQ. The team also confirms accessory suppliers and the final terms before sending the response."
+        ]
+      ],
+      "asset": "pump-rfq.webp",
+      "alt": "Illustration of a pump, motor, technical drawing and request for quotation",
+      "website": "https://shapotools.com/",
+      "summary": "A pump RFQ could take a week to work through. We built AI tools to read the tender, trace requirements and draft a response."
+    },
+    {
+      "slug": "case-studies/okno-modhomes-experience",
+      "name": "Okno Modhomes",
+      "faq": [
+        [
+          "How does the site help people find a model?",
+          "Visitors can browse designs in context and open the models that interest them. A buyer can move directly from a particular home to an enquiry."
+        ],
+        [
+          "Why use motion for modular homes?",
+          "Moving through the setting shows the relationship between the home and the landscape. It gives buyers a sense of scale as they explore."
+        ]
+      ],
+      "asset": "case-okno.webp",
+      "alt": "Okno’s Forza home",
+      "website": "https://www.oknomodhomes.com/",
+      "capture": "studio-5",
+      "summary": "We made Okno’s modular homes easier to discover with an interactive website that lets buyers explore each model in its setting."
+    }
+  ],
+  "partners": [
+    [
+      "NHB Ball & Roller",
+      "https://nhbball.com/",
+      "nhb-ball-and-roller.webp"
+    ],
+    [
+      "Walk Thru My Plan",
+      "https://walkthrumyplan.com/",
+      "walk-thru-my-plan.webp"
+    ],
+    [
+      "Skillocraft",
+      "https://skillocraft.com/",
+      "skillocraft.svg"
+    ],
+    [
+      "Opro Maldives",
+      "https://opromaldives.com/",
+      "opro.jpg"
+    ],
+    [
+      "Shapotools",
+      "https://shapotools.com/",
+      "shapotools.jpg"
+    ],
+    [
+      "Proofit",
+      "https://proofitcompany.com/",
+      "proofit.jpg"
+    ],
+    [
+      "Okno Modhomes",
+      "https://www.oknomodhomes.com/",
+      "okno.webp"
+    ],
+    [
+      "Vivid Design Studio",
+      "https://www.vividdesignstudio.com/",
+      "vivid-design-studio.png"
+    ],
+    [
+      "Ohh My Dog",
+      "https://ohh-my-dog.vercel.app/#pefe",
+      "ohh-my-dog.png"
+    ],
+    [
+      "Terracon India",
+      "https://www.terraconindia.com/",
+      "terracon.jpg"
+    ]
+  ]
+}

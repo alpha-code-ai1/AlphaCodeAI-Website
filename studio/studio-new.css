@@ -1,0 +1,30 @@
+/* Night sky */
+[data-theme=dark] .home .flight,[data-theme=dark] .home .play:not([hidden]){display:block}
+[data-theme=dark] .home .flight:not(.live) canvas{background-image:url(wave-dark.webp)}
+[data-theme=dark] .home .field{background:
+radial-gradient(ellipse 42% 42% at 85% 60%,#304e974a,transparent),
+radial-gradient(ellipse 42% 58% at 73% 46%,#3d438d 0,#152355 44%,#0d1636 67%,transparent 100%),
+linear-gradient(124deg,#040817,#0b1333 64%,#090d28);position:fixed;height:100%;inset:0}
+[data-theme=dark] .field:not(.ready):after{display:none}
+[data-theme=dark] .field:not(.ready)+.journey :is(.cap,.systems){background:none}
+[data-theme=dark] .hero .newHeading{font-size:.94em;line-height:1.025}
+[data-theme=dark] .flight .stars{filter:drop-shadow(0 0 10px #867fff)}
+[data-theme=dark] .flight .orbit{opacity:.68}
+[data-theme=dark] .home .outro {background:linear-gradient(115deg,#070b21 23%,#192356 73%,#161c47)}
+[data-theme=dark] .home .outro h2{font-size:6.1vw;max-width:10ch}
+[data-theme=dark] .inside .intro,[data-theme=dark] .inside .outro,[data-theme=dark] .inside .contact{background:linear-gradient(105deg,#060a1e,#111d4b)}
+[data-theme=dark] .home .clients{position:relative}
+[data-theme=dark] .field canvas{width:100%;height:100%}
+@media(min-width:761px) and (min-aspect-ratio:4/5){
+[data-theme=dark] .home .outro{display:flex;align-items:center;justify-content:flex-start;padding:9vw var(--pad);text-align:left;min-height:72vh}
+[data-theme=dark] .home .outro .tag{justify-content:flex-start}
+[data-theme=dark] .home .outro .btn{margin-left:0}
+}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ [data-theme=dark] .home .hero{padding-top:calc(var(--botY) + var(--size)*.465)}
+ [data-theme=dark] .home .field{background:radial-gradient(ellipse 80% 45% at 50% 31%,#374281,#101a40 62%,transparent),#080d26}
+ [data-theme=dark] .home .outro h2{font-size:12vw;max-width:none}
+ [data-theme=dark] .hero h1{font-size:min(15.8vw,9svh)}
+}
+@media(prefers-reduced-motion:reduce){.home .flight{position:absolute}}
+

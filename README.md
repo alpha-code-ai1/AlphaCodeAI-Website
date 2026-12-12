@@ -1,3 +1,9 @@
+# AlphaCodeAI production site
+
+The website is now built from [studio](studio/README.md) using the root vercel.json. Run npm ci --prefix studio and then node deploy.cjs from inside studio after installing dependencies. Serve studio/site at the web root. The React sources and instructions below are retained for reference.
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +74,4 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
