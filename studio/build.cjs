@@ -37,6 +37,7 @@ const nav = [
   ["case-studies", "Case studies"],
   ["clients", "Clients"],
   ["about", "About"],
+  ["careers", "Careers"],
 ];
 function page(slug, title, active, content, desc) {
   base = "../".repeat(slug ? slug.split("/").length : 0);
@@ -76,7 +77,7 @@ if(location.protocol.startsWith('http')){const t=document.createElement('style')
 <a href="#main" class="skip">Skip to content</a>
 <header><div class="bar">${logo()}<nav id="nav">${mode?'<a href="#work">Client work</a><a href="#plan">Project planner</a><a href="#questions">FAQs</a>':nav.map(([path, text]) => `<a href="${link(path)}" ${path === active ? 'aria-current="page"' : ""}>${text}</a>`).join("")}</nav><div class="tools">${themeButton}${mode?btn('<span class="longLabel">'+mode.short+'</span><span class="compactLabel">Start</span>',"#plan","btn ink"):btn("Let’s talk", link("contact"), "btn ink")}</div><button class="menu" aria-expanded="false" aria-label="Toggle navigation" aria-controls="nav"><i></i><i></i></button></div></header>
 <main id="main">${content()}</main>
-${slug !== "contact" && !mode ? `<section class="outro" id="contact"><div class="reveal">${tag("Start a conversation")}<h2>What can we <em>build together?</em></h2>${cta()}</div></section>` : ""}
+${slug !== "contact" && active !== "careers" && !mode ? `<section class="outro" id="contact"><div class="reveal">${tag("Start a conversation")}<h2>What can we <em>build together?</em></h2>${cta()}</div></section>` : ""}
 <footer>${logo()}<div>${nav
       .slice(0)
       .map(([s, t]) => `<a href="${link(s)}">${t}</a>`)
@@ -176,6 +177,7 @@ require("./interiors.cjs")({showcase,links,
   linkedin,
   cta,
 });
+require("./careers.cjs")({page,link,tag,btn,arrow,image,mail});
 fs.writeFileSync("site/assets/mark.svg", mark);
 // Direct local previews share a single canonical homepage.
 for (const mode of ["light", "dark"]) {
@@ -185,6 +187,8 @@ for (const mode of ["light", "dark"]) {
   );
 }
 const urls = [
+  "careers",
+  ...require("./roles.cjs").map(role => "careers/" + role.slug),
   ...offers.map(o=>o.slug),
   "",
   "services",
@@ -214,6 +218,7 @@ fs.writeFileSync(
 fs.writeFileSync(
   "site/assets/style.css",
   fs.readFileSync("style.css", "utf8") +
+    "\n" + fs.readFileSync("careers.css", "utf8") +
     "\n" +
     fs.readFileSync("studio.css", "utf8") +
     "\n" +

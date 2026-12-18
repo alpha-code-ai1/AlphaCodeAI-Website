@@ -1,4 +1,34 @@
 import {ScrollTrigger} from "gsap/ScrollTrigger"
+const team = document.querySelector("#jobTeam")
+if (team) {
+  team.parentElement.hidden = false
+  team.onchange = () => {
+    const rows = document.querySelectorAll(".jobRow")
+    let count = 0
+    for (const row of rows) {
+      row.hidden = team.selectedIndex > 0 && row.dataset.team !== team.value
+      if (!row.hidden) count++
+    }
+    document.querySelector(".jobHeading sup").textContent = count
+    ScrollTrigger.refresh()
+  }
+  team.onchange()
+}
+const copyTemplate = document.querySelector(".jobDetail details button")
+if (copyTemplate) {
+  copyTemplate.hidden = false
+  copyTemplate.onclick = async () => {
+    const box = copyTemplate.previousElementSibling
+    try {
+      await navigator.clipboard.writeText(box.value)
+      copyTemplate.textContent = "Copied"
+    } catch {
+      box.focus()
+      box.select()
+      copyTemplate.textContent = "Selected for copying"
+    }
+  }
+}
 const all=(s,p=document)=>[...p.querySelectorAll(s)]
 const choose=(b,sel)=>all(sel,b.parentElement).forEach(q=>q.setAttribute('aria-pressed',q===b))
 const refresh=()=>requestAnimationFrame(()=>ScrollTrigger.refresh())

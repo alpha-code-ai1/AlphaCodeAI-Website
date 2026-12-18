@@ -1,0 +1,46 @@
+@media (min-width:851px) and (max-width:1180px) {
+  header .bar #nav {gap:clamp(10px,calc(6vw - 44px),26px);left:49%}
+  header .bar #nav a {font-size:clamp(12px,1.4vw,15px)}
+}
+.hiring,.jobDetail {background:var(--sky);padding:clamp(125px,10vw,175px) var(--pad) 5vw}
+.hiring {display:grid;grid-template-columns:1.5fr 1fr;align-items:center}
+.hiring img {display:block;width:100%;max-height:32vw;object-fit:contain}
+.hiring h1,.jobDetail h1 {font-size:clamp(54px,7.4vw,150px);margin:22px 0}
+.hiring p,.jobDetail p {font-size:clamp(18px,1.45vw,26px);max-width:54ch}
+.hiring .btn {margin-top:30px}
+.vacancies {padding:clamp(42px,5vw,90px) var(--pad) 9vw}
+.jobHeading,.jobRow {display:flex;align-items:center;justify-content:space-between;gap:16px}
+.jobHeading {margin-bottom:2vw;flex-wrap:wrap}
+.jobHeading h2 {font-size:clamp(36px,4vw,85px)}
+.jobHeading sup {font:500 .4em Mono,monospace;color:var(--accent);vertical-align:top}
+.jobHeading select {background:var(--surface);color:var(--ink);font:inherit;padding:10px 16px;margin-left:10px;border:1px solid var(--line);border-radius:30px;cursor:pointer}
+.jobRow {border-top:1px solid var(--line);padding:clamp(24px,2.6vw,50px) 0}
+.jobRow:last-child {border-bottom:1px solid var(--line)}
+.jobRow span {flex:1;font-size:clamp(25px,2.7vw,60px);line-height:1.1;letter-spacing:-.05em}
+.jobRow small {width:25%;font-size:clamp(16px,1.25vw,25px);color:var(--dim)}
+.jobRow .arrow {width:2em;height:2em;color:var(--accent)}
+.jobRow:hover,.jobBack,.jobDetail summary,.jobDetail details button {color:var(--accent);cursor:pointer}
+.jobBack {display:inline-flex;gap:10px;align-items:center;margin-bottom:3rem}
+.jobBack svg {transform:rotate(180deg)}
+.jobLayout {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:6vw;align-items:start}
+.jobDetail h1 {font-size:clamp(48px,5.6vw,115px)}
+.jobDetail h2 {font-size:clamp(29px,2.4vw,54px);letter-spacing:-.045em;margin:1.4em 0 .6em}
+.jobDetail ul {padding-left:1.2em;font-size:clamp(17px,1.25vw,25px);color:var(--dim)}
+.jobDetail li {padding-left:.3em;margin:.7em 0}
+.jobDetail li::marker {color:var(--accent)}
+.jobDetail aside {background:var(--surface);padding:clamp(24px,3vw,66px);border:1px solid var(--line);border-radius:24px;overflow-wrap:anywhere}
+.jobDetail aside h2 {margin-top:0}
+.jobDetail aside p,.jobDetail details {font-size:clamp(16px,1.14vw,23px);margin-top:1em}
+.jobDetail strong {display:block;font-weight:600;font-size:clamp(19px,1.45vw,28px);margin:1em 0}
+.jobDetail textarea {font:inherit;color:inherit;width:100%;padding:12px;border:1px solid var(--line);background:var(--paper);margin:14px 0}
+@media(max-width:760px){
+  .hiring,.jobLayout {display:block}
+  .hiring,.jobDetail {padding-block:106px 44px}
+  .hiring img {display:none}
+  .jobHeading {margin-bottom:24px}
+  .jobRow {display:grid;grid-template-columns:1fr auto;gap:7px}
+  .jobRow small {width:auto}
+  .jobRow .arrow {grid-area:1/2/3/3;width:25px}
+  .jobDetail aside {margin-top:36px}
+  .jobDetail h1 {font-size:clamp(40px,11vw,62px)}
+}
